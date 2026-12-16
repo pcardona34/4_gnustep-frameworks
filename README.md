@@ -12,6 +12,10 @@ It is a module required by agnostep-desktop to install GNUstep Frameworks.
 
 These Frameworks and Libs will be installed within Agnostep Desktop.
 
+- ALL: install all the following frameworks in one shot.
+
+One by one:
+
 - Addresses: needed by AddressManager, GNUMail...
 - DesktopKit: needed by MountUp.
 - HighlighterKit: needed by Gem.
