@@ -1,0 +1,17 @@
+Read issue:
+https://github.com/gnustep/libs-dbuskit/issues/7
+
+./DBusKit/DKNotificationCenter.h:202:47: warning: use of C-style parameters in Objective-C method declarations is deprecated [-Wdeprecated-declarations]
+  202 |    filtersAndIndices: (NSString*)firstFilter, NSUInteger firstindex, ... DK_METHOD_DEPRECATED;
+      |                                               ^
+./DBusKit/DKNotificationCenter.h:293:50: warning: use of C-style parameters in Objective-C method declarations is deprecated [-Wdeprecated-declarations]
+  293 |       filtersAndIndices: (NSString*)firstFilter, NSUInteger firstindex,
+... DK_METHOD_DEPRECATED;
+      |                                                  ^
+DKUserNotification.m:67:1: error: illegal redeclaration of property in class extension 'NSUserNotification' (attribute must be 'readwrite', while its primary must be 'readonly')
+   67 | @property (readwrite) NSDate *actualDeliveryDate;
+      | ^
+/include/Foundation/NSUserNotification.h:116:36: note: property declared here
+  116 | @property (copy, nullable) NSDate *actualDeliveryDate;
+      |                                    ^
+2 warnings and 1 error generated.

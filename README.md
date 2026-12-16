@@ -2,7 +2,7 @@
 
 ## What is gnustep-frameworks?
 
-It is a module required by agnostep-desktop to install Frameworks and libs.
+It is a module required by agnostep-desktop to install GNUstep Frameworks.
 
 > [!CAUTION]
 > Do no try to use out of [agnostep-desktop](../../../agnostep-desktop).
@@ -12,8 +12,24 @@ It is a module required by agnostep-desktop to install Frameworks and libs.
 
 These Frameworks and Libs will be installed within Agnostep Desktop.
 
-- (...)
-- **To be completed**
+- Addresses: needed by AddressManager, GNUMail...
+- DesktopKit: needed by MountUp.
+- HighlighterKit: needed by Gem.
+- HKThemes: needed by HighlighterKit
+- netclasses: needed by TalkSoup.
+- Pantomime: needed by GNUMail.
+- PDFKit: needed by GWorkspace Inspector.
+- Performance: neeed by Renaissance.
+- Renaissance: needed by most of Agnostep Applications and PaperScan.
+- RSSKit: needed by Grr.
+- SimpleWebKit: needed by several apps like Vespucci.
+- StepTalk:  scripting framework used by several apps.
+- SystemKit: needed by MountUp.
+- WebServices: used by ?
 
 > [!NOTE]
-> This is a work in progress targeted for Agnostep 3rd Release. 
+> This is a work in progress targeted for Agnostep 3rd Release.
+
+## Purgatory
+
+- DBusKit: build  fails. See [issue](https://github.com/gnustep/libs-dbuskit/issues/7).
