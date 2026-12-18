@@ -17,7 +17,6 @@ These Frameworks and Libs will be installed within Agnostep Desktop.
 One by one:
 
 - Addresses: needed by AddressManager, GNUMail...
-- DesktopKit: needed by MountUp.
 - HighlighterKit: needed by Gem.
 - HKThemes: needed by HighlighterKit
 - netclasses: needed by TalkSoup.
@@ -28,7 +27,6 @@ One by one:
 - RSSKit: needed by Grr.
 - SimpleWebKit: needed by several apps like Vespucci.
 - StepTalk:  scripting framework used by several apps.
-- SystemKit: needed by MountUp.
 - WebServices: used by ?
 
 > [!NOTE]
@@ -37,3 +35,5 @@ One by one:
 ## Purgatory
 
 - DBusKit: build  fails. See [issue](https://github.com/gnustep/libs-dbuskit/issues/7).
+- DesktopKit: needed by MountUp, but circular dep with SystemKit
+- SystemKit: needed by MountUp, but circular dep with DesktopKit
