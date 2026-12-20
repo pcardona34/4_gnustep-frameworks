@@ -1,3 +1,0 @@
-### List of dependencies: one per line
-libfreetype-dev
-### End of list

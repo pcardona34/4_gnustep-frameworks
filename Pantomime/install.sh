@@ -29,17 +29,6 @@ fi
 ### You must be superuser to install
 sudo -v
 
-### Dependencies
-#################################
-. ./DEPS.ini
-
-if [ -n "${DEBS}" ];then
-	install_deps "${DEBS}"
-fi
-
-stop
-sleep 3;clear
-
 ### Build and Install the GNUstep Item
 clear
 
