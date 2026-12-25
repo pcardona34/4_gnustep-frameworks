@@ -5,7 +5,7 @@
 It is a module required by agnostep-desktop to install GNUstep Frameworks.
 
 > [!CAUTION]
-> Do no try to use out of [agnostep-desktop](../../../agnostep-desktop).
+> Do no try to use out of [Agnostep Desktop Wizard](../../../agnostep-desktop).
 > 
 
 ## List of Frameworks
